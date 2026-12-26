@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:36:07.831736+00:00",
+  "updated_at": "2026-12-26T07:47:39.807262+00:00",
   "schedule_minutes": 30,
   "osaka_rows": [],
   "scope": {
@@ -19,13 +19,13 @@
       "retail_yen": 574800,
       "source": "KaitoriX",
       "source_url": "https://kaitorix.app/series/iphone-18",
-      "price_yen": 552000,
+      "price_yen": 546000,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "1位 iPhone Duo 2TB スターホワイト MK2A4J/A SIMフリー （他 1 カラー同額） ¥552,000 30社"
+      "matched_text": "1位 iPhone Duo 2TB スターホワイト MK2A4J/A SIMフリー （他 1 カラー同額） ¥546,000 32社"
     },
     {
       "model": "iPhone Duo",
@@ -34,13 +34,13 @@
       "retail_yen": 574800,
       "source": "KaitoriX",
       "source_url": "https://kaitorix.app/series/iphone-18",
-      "price_yen": 552000,
+      "price_yen": 546000,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "1位 iPhone Duo 2TB スターホワイト MK2A4J/A SIMフリー （他 1 カラー同額） ¥552,000 30社 (他 1 カラー同額)"
+      "matched_text": "1位 iPhone Duo 2TB スターホワイト MK2A4J/A SIMフリー （他 1 カラー同額） ¥546,000 32社 (他 1 カラー同額)"
     },
     {
       "model": "iPhone Duo",
@@ -52,10 +52,10 @@
       "price_yen": 465500,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "2位 iPhone Duo 1TB スターホワイト MK284J/A SIMフリー （他 1 カラー同額） ¥465,500 32社"
+      "matched_text": "2位 iPhone Duo 1TB スターホワイト MK284J/A SIMフリー （他 1 カラー同額） ¥465,500 34社"
     },
     {
       "model": "iPhone Duo",
@@ -67,10 +67,10 @@
       "price_yen": 465500,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "2位 iPhone Duo 1TB スターホワイト MK284J/A SIMフリー （他 1 カラー同額） ¥465,500 32社 (他 1 カラー同額)"
+      "matched_text": "2位 iPhone Duo 1TB スターホワイト MK284J/A SIMフリー （他 1 カラー同額） ¥465,500 34社 (他 1 カラー同額)"
     },
     {
       "model": "iPhone 18 Pro Max",
@@ -79,13 +79,13 @@
       "retail_yen": 449800,
       "source": "KaitoriX",
       "source_url": "https://kaitorix.app/series/iphone-18",
-      "price_yen": 402000,
+      "price_yen": 402500,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "3位 iPhone 18 Pro Max 2TB バーガンディ MJXL4J/A SIMフリー ¥402,000 32社"
+      "matched_text": "3位 iPhone 18 Pro Max 2TB バーガンディ MJXL4J/A SIMフリー ¥402,500 33社"
     },
     {
       "model": "iPhone Duo",
@@ -97,10 +97,10 @@
       "price_yen": 397000,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "4位 iPhone Duo 512GB ナイトスカイ MK274J/A SIMフリー ¥397,000 34社"
+      "matched_text": "4位 iPhone Duo 512GB ナイトスカイ MK274J/A SIMフリー ¥397,000 37社"
     },
     {
       "model": "iPhone Duo",
@@ -112,10 +112,10 @@
       "price_yen": 395000,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "5位 iPhone Duo 512GB スターホワイト MK264J/A SIMフリー ¥395,000 34社"
+      "matched_text": "5位 iPhone Duo 512GB スターホワイト MK264J/A SIMフリー ¥395,000 37社"
     },
     {
       "model": "iPhone Duo",
@@ -127,10 +127,10 @@
       "price_yen": 358500,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "10位 iPhone Duo 256GB スターホワイト MK244J/A SIMフリー （他 1 カラー同額） ¥358,500 34社"
+      "matched_text": "10位 iPhone Duo 256GB スターホワイト MK244J/A SIMフリー （他 1 カラー同額） ¥358,500 37社"
     },
     {
       "model": "iPhone Duo",
@@ -142,10 +142,10 @@
       "price_yen": 358500,
       "currency": "JPY",
       "condition": "unopened_new",
-      "observed_at": "2026-12-26T01:36:07.071835+00:00",
+      "observed_at": "2026-12-26T07:47:39.358910+00:00",
       "verification": "comparison_only",
       "price_type": "market_listed_price",
-      "matched_text": "10位 iPhone Duo 256GB スターホワイト MK244J/A SIMフリー （他 1 カラー同額） ¥358,500 34社 (他 1 カラー同額)"
+      "matched_text": "10位 iPhone Duo 256GB スターホワイト MK244J/A SIMフリー （他 1 カラー同額） ¥358,500 37社 (他 1 カラー同額)"
     }
   ],
   "source_errors": []
